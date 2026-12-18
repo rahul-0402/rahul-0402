@@ -13,7 +13,7 @@ These days I care most about:
 
 | Project | What it shows | Status |
 |---|---|---|
-| [android-build-logic](https://github.com/rahul-0402/android-build-logic) | Gradle convention plugins, version catalog and CI template shared by every project below | 🚧 In progress |
+| [android-build-logic](https://github.com/rahul-0402/android-build-logic) | Gradle convention plugins, version catalog and CI template shared by every project below | ✅ v1.0.0 |
 | [compose-design-system](https://github.com/rahul-0402/compose-design-system) | Tokens, theming and Compose components with screenshot tests, published to Maven Central | 📝 Planned |
 | Offline-first sync app | Room + WorkManager sync engine with conflict resolution | 📝 Planned |
 | Secure vault | Keystore/TEE encryption, BiometricPrompt + CryptoObject, threat model | 📝 Planned |
